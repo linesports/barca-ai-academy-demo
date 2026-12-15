@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1540" viewBox="0 0 1440 1540" fill="none">
+  <!-- A training pitch, drawn as two separate passes of chalk on the jersey. -->
+  <g transform="rotate(-16 720 770)">
+    <g stroke="#99b8f3" stroke-width="1.7" opacity=".32">
+      <path d="M142 -120h1156v1780H142zM142 770H1298"/>
+      <circle cx="720" cy="770" r="155"/>
+      <circle cx="720" cy="770" r="5" fill="#99b8f3"/>
+      <path d="M378 -120V160H1062V-120M378 1660v-280H1062v280M565 1660v-92h310v92M565 -120v92h310v-92"/>
+      <path d="M596 160a155 155 0 0 0 248 0M596 1380a155 155 0 0 1 248 0"/>
+    </g>
+    <g stroke="#a9c5ff" stroke-width="2.2" stroke-linecap="round" opacity=".48">
+      <path d="M297 855Q187 498 482 366M551 364Q908 454 1112 211M1075 694Q1246 1043 936 1270M868 1279Q534 1187 398 1331" stroke-dasharray="6 14"/>
+      <path d="M452 358l37 4-17 33M1083 217l33-11-3 32M970 1272l-39 1 16-32M431 1325l-37 10 5-33"/>
+      <circle cx="304" cy="889" r="13"/>
+      <circle cx="518" cy="355" r="13"/>
+      <circle cx="1061" cy="659" r="13"/>
+      <circle cx="899" cy="1286" r="13"/>
+      <path d="M819 470l18 18m0-18-18 18M615 1164l18 18m0-18-18 18M387 609l18 18m0-18-18 18M1101 991l18 18m0-18-18 18"/>
+    </g>
+  </g>
+</svg>
